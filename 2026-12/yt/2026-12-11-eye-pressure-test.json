@@ -3,52 +3,58 @@
  "speed": 1.0,
  "scenes": [
   {
-   "big": "That puff of air?",
-   "en": "Ever wondered what it checks?",
+   "full": true,
+   "image": "tools/assets/ai/2026-12-11-murugan-tonometer.jpg",
+   "big": "That air puff?",
+   "en": "Here's what it actually checks.",
    "ta": "கண்ணில் காற்று ஊதும் சோதனை எதற்கு?",
-   "say": "That sudden puff of air during an eye test. Do you know what it actually checks?"
+   "say": "That puff of air at the eye test? Here's what it checks."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-11-murugan-surprise.jpg",
    "big": "Eye pressure",
-   "en": "It measures the pressure inside your eye. Painless, takes seconds.",
-   "ta": "கண்ணின் உள் அழுத்தத்தை அளக்கும்",
-   "say": "It measures the pressure inside your eye. It's painless, quick, and nothing touches your eye."
+   "en": "Quick and painless. Nothing touches your eye.",
+   "ta": "கண்ணின் உள் அழுத்தத்தை அளக்கிறது; வலி இல்லை",
+   "say": "It measures the pressure inside your eye. Painless, and nothing touches your eye."
   },
   {
-   "full": true,
-   "image": "tools/assets/ai/2026-11-22-ravi-bp-check.jpg",
    "big": "Why it matters",
-   "en": "If eye fluid drains too slowly, pressure can harm the optic nerve.",
-   "ta": "அழுத்தம் அதிகமானால் பார்வை நரம்பு பாதிக்கலாம்",
-   "say": "Your eye keeps making and draining a clear fluid. If it drains too slowly, pressure can build up and damage the optic nerve. This is linked to glaucoma."
+   "en": "Raised eye pressure is a major risk for glaucoma, which damages the optic nerve.",
+   "ta": "அழுத்தம் அதிகமானால் கிளாக்கோமா வர வாய்ப்பு அதிகம்",
+   "say": "Raised eye pressure is a major risk for glaucoma, which damages the optic nerve."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-11-murugan-crossing.jpg",
    "big": "Did you know?",
-   "en": "Glaucoma often has no pain and no early signs. Lost vision can't come back.",
-   "ta": "ஆரம்பத்தில் வலியும் அறிகுறியும் இருக்காது",
-   "say": "Did you know? Glaucoma often has no pain and no early warning signs. Side vision is lost slowly, and lost vision cannot be brought back."
+   "en": "Glaucoma often has no early signs. Lost side vision can't come back.",
+   "ta": "ஆரம்பத்தில் அறிகுறி இருக்காது; இழந்த பார்வை திரும்ப வராது",
+   "say": "Did you know? Glaucoma often has no early signs, and lost side vision cannot come back."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-18-father-son-album.jpg",
-   "big": "Higher risk if...",
-   "en": "Over 40, family history, diabetes, high short sight",
-   "ta": "40 வயதுக்கு மேல், குடும்பத்தில் யாருக்காவது இருந்தால்",
-   "say": "Your risk is higher if you're over forty, if a parent or sibling has glaucoma, if you have diabetes, or if you have high short sight."
-  },
-  {
-   "big": "Urgent if...",
-   "en": "Sudden eye pain, red eye, headache, halos around lights",
-   "ta": "திடீர் கண் வலி, சிவப்பு, ஒளியைச் சுற்றி வளையம்: உடனே மருத்துவரிடம்",
-   "say": "See an eye specialist urgently if you get sudden severe eye pain, a red eye, a headache with vomiting, or rainbow halos around lights."
+   "image": "tools/assets/ai/2026-12-11-murugan-father-photo.jpg",
+   "big": "Higher risk",
+   "en": "Over 40, glaucoma in the family, diabetes, or high short sight.",
+   "ta": "40 வயதுக்கு மேல், குடும்பத்தில் கிளாக்கோமா, நீரிழிவு இருந்தால் கவனம்",
+   "say": "Your risk is higher over forty, with a family history, diabetes, or high short sight."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-19-daughter-appa-phone.jpg",
-   "big": "Check it yearly",
-   "en": "Book an eye test today.",
-   "ta": "வருடம் ஒருமுறை கண் அழுத்தம் பார்க்கவும்",
-   "say": "The puff test is one part of glaucoma screening, along with checking the optic nerve. Over forty? Get checked every year. Book an eye test today."
+   "image": "tools/assets/ai/2026-12-11-murugan-eye-pain.jpg",
+   "big": "Urgent if…",
+   "en": "Sudden severe eye pain, red eye, headache with vomiting, or halos around lights.",
+   "ta": "திடீர் கடும் கண் வலி, சிவந்த கண், வாந்தியுடன் தலைவலி: உடனே மருத்துவரிடம்",
+   "say": "Sudden severe eye pain with a red eye? See an eye specialist right away."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-11-murugan-shanthi-park.jpg",
+   "big": "Over 40? Get checked",
+   "en": "Eye pressure plus an optic nerve check. Book an eye test today.",
+   "ta": "40 வயதுக்கு மேல் தவறாமல் கண் பரிசோதனை செய்யுங்கள்",
+   "say": "Over forty? Get checked regularly. Book an eye test today."
   }
  ]
 }
