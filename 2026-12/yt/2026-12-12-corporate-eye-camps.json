@@ -4,51 +4,57 @@
  "scenes": [
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-21-arun-rubbing-eyes.jpg",
-   "big": "Your team's eyes are tired",
+   "image": "tools/assets/ai/2026-12-12-karthik-tired-desk.jpg",
+   "big": "Tired eyes at work?",
    "en": "Screens all day. No eye check in years?",
-   "ta": "நாள் முழுக்க திரை, கண் பரிசோதனை இல்லையா?",
-   "say": "Your team stares at screens all day. When did they last get their eyes checked?"
-  },
-  {
-   "big": "LenzKare eye camps",
-   "en": "At your office, apartment, school or community hall. From 50 people.",
-   "ta": "அலுவலகம், குடியிருப்பு, பள்ளியில் கண் முகாம். 50 பேர் முதல்",
-   "say": "LenzKare runs eye camps at your office, apartment, school or community hall, for groups of fifty people or more."
+   "ta": "நாள் முழுக்க திரை; கண் பரிசோதனை எப்போது?",
+   "say": "Screens all day. When did your team last get an eye check?"
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-19-woman-desk-setup.jpg",
+   "image": "tools/assets/ai/2026-12-12-camp-community-hall.jpg",
+   "big": "LenzKare eye camps",
+   "en": "At your office, apartment, school or community hall. 50+ people.",
+   "ta": "அலுவலகம், குடியிருப்பு, பள்ளியில் கண் முகாம்; 50 பேர் முதல்",
+   "say": "LenzKare brings an eye camp to your office, apartment, school or hall, for fifty people or more."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-12-karthik-eye-chart.jpg",
    "big": "What's checked",
-   "en": "Vision and eye power, screen-strain advice, who needs a specialist",
-   "ta": "பார்வை, கண் பவர், கண் சோர்வு ஆலோசனை",
-   "say": "We check vision and eye power, give screen-strain advice, and tell people if they need to see an eye specialist."
+   "en": "Vision and eye power, screen-strain tips, who needs a specialist.",
+   "ta": "பார்வை, கண் பவர் பரிசோதனை, கண் சோர்வு ஆலோசனை",
+   "say": "We check vision and eye power, share screen-strain tips, and say who should see a specialist."
   },
   {
    "big": "Did you know?",
-   "en": "WHO: about 1 billion people have vision problems that were preventable or are not yet treated.",
-   "ta": "பலருக்கு தெரியாமலே கண் பவர் இருக்கும்",
-   "say": "Did you know? The World Health Organization says about one billion people have a vision problem that could have been prevented, or is still not treated. Often it is simply uncorrected power."
+   "en": "WHO: at least 1 billion people have vision problems that were preventable or not yet treated.",
+   "ta": "WHO: 100 கோடி பேருக்கு தடுக்கக்கூடிய அல்லது சிகிச்சை பெறாத பார்வை குறைபாடு",
+   "say": "Did you know? The World Health Organization says at least one billion people have a vision problem that was preventable, or not yet treated."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-23-priya-office-smile.jpg",
-   "big": "Why companies do it",
-   "en": "Clearer vision, fewer headaches, happier teams.",
-   "ta": "தெளிவான பார்வை, குறைந்த தலைவலி, மகிழ்ச்சியான குழு",
-   "say": "Clear vision means fewer headaches, less eye strain, and a happier, more productive team."
-  },
-  {
+   "image": "tools/assets/ai/2026-12-12-nandhini-new-glasses.jpg",
    "big": "Need glasses?",
    "en": "Buy 1 Get 1 FREE on spectacles with LenzKare Fusion lenses.",
    "ta": "ஃப்யூஷன் லென்ஸ் கண்ணாடிக்கு ஒன்று வாங்கினால் ஒன்று இலவசம்",
-   "say": "Team members who need glasses get buy one get one free on spectacles with LenzKare Fusion lenses."
+   "say": "Need glasses? Buy one get one free on spectacles with LenzKare Fusion lenses."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-12-team-happy-glasses.jpg",
+   "big": "Clearer vision",
+   "en": "Fewer headaches, less eye strain, a happier team.",
+   "ta": "தெளிவான பார்வை, குறைந்த தலைவலி, மகிழ்ச்சியான குழு",
+   "say": "Clearer vision means fewer headaches and a happier team."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-12-arvind-hr-phone.jpg",
    "big": "Plan an eye camp",
-   "en": "WhatsApp 044 4356 9998",
-   "ta": "கண் முகாமுக்கு வாட்ஸ்அப் செய்யுங்கள்",
-   "say": "HR managers, residents' associations and schools: plan an eye camp for your people. Message us on WhatsApp today."
+   "en": "HR, RWAs, schools: WhatsApp 044 4356 9998",
+   "ta": "கண் முகாமுக்கு வாட்ஸ்அப் செய்யுங்கள்: 044 4356 9998",
+   "say": "HR teams, apartment associations and school heads: plan your eye camp with us on WhatsApp today."
   }
  ]
 }
