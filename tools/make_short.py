@@ -16,7 +16,7 @@ Spec:
      "ta": "3 வினாடியில் படிக்க முடியுமா?",       # Tamil line under it (optional)
      "say": "Can you read this line in three seconds?",  # voiceover (English)
      "image": "tools/assets/pro-1.jpg",          # optional photo (product photo, or AI image in tools/assets/ai/)
-     "full": true,                               # optional: photo fills the whole screen (Shorts only),
+     "full": true,                               # optional: photo fills the whole screen (Shorts and long videos),
                                                  #   text sits on a dark gradient at the bottom;
                                                  #   no label on screen; only the LenzKare logo appears
      "big": "E  F  P",                           # optional extra-large text (eye-chart style)
@@ -100,7 +100,8 @@ def render_full(sc, idx, n, W, H, out):
     """Full-screen photo scene: image covers the frame, dark gradient at the bottom, text on top of it.
     For a "video" scene it writes a transparent overlay PNG (gradient + text + logo) to lay over the clip."""
     y = np.linspace(0, 1, H)[:, None]
-    a = (np.clip((y - 0.36) / 0.30, 0, 1) ** 1.2 * 230 + np.clip((0.12 - y) / 0.12, 0, 1) * 110).astype(np.uint8)
+    y0 = 0.36 if W < H else 0.42
+    a = (np.clip((y - y0) / 0.30, 0, 1) ** 1.2 * 230 + np.clip((0.12 - y) / 0.12, 0, 1) * 110).astype(np.uint8)
     shade = Image.fromarray(np.repeat(a, W, axis=1), "L")
     if sc.get("video"):
         im = Image.new("RGBA", (W, H), (4, 40, 37, 0))
@@ -135,7 +136,7 @@ def render_full(sc, idx, n, W, H, out):
         for ln in wrap(d, sc["ta"], ft, textw - 60):
             ops.append(("t", ln, ft, int(ft.size * 1.6)))
     total = sum(o[3] for o in ops)
-    y = int(H * 0.80) - total  # keep clear of the Shorts UI at the bottom
+    y = int(H * (0.80 if W < H else 0.92)) - total  # Shorts: keep clear of the Shorts UI at the bottom
     cx = W // 2
     for kind, ln, f, h in ops:
         if kind in ("w", "y"):
@@ -152,7 +153,7 @@ def render_full(sc, idx, n, W, H, out):
     im.save(out)
 
 def render_scene(sc, idx, n, W, H, out):
-    if sc.get("video") or (sc.get("full") and sc.get("image") and W < H):
+    if sc.get("video") or (sc.get("full") and sc.get("image")):
         return render_full(sc, idx, n, W, H, out)
     im = bg(W, H)
     d = ImageDraw.Draw(im)

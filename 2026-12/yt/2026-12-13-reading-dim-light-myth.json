@@ -4,53 +4,57 @@
  "scenes": [
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-23-priya-sleepy-bed.jpg",
+   "image": "tools/assets/ai/2026-12-13-meena-dim-lamp.jpg",
    "big": "Dim light ruins eyes?",
    "en": "Myth or fact?",
    "ta": "மங்கலான வெளிச்சத்தில் படித்தால் கண் கெடுமா?",
-   "say": "Reading in dim light will ruin your eyes. Myth, or fact?"
-  },
-  {
-   "big": "MYTH",
-   "en": "Dim light does not cause permanent eye damage.",
-   "ta": "இது தவறான நம்பிக்கை. நிரந்தர பாதிப்பு இல்லை",
-   "say": "It's a myth. Reading in dim light does not permanently damage your eyes."
-  },
-  {
-   "big": "But it tires them",
-   "en": "Your eyes strain to focus and blink less: tired, dry eyes, headache.",
-   "ta": "கண் கடினமாக வேலை செய்யும், சோர்வு வரும்",
-   "say": "But it does make them work harder. In low light, your eyes strain to focus, and you blink less. That leads to tired, dry eyes and headaches. The good news: it goes away with rest."
+   "say": "Reading in dim light ruins your eyes? Myth, or fact?"
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-19-woman-window.jpg",
+   "image": "tools/assets/ai/2026-12-13-meena-rub-eyes.jpg",
+   "big": "MYTH, but…",
+   "en": "No permanent damage. But tired, dry, achy eyes.",
+   "ta": "நிரந்தர பாதிப்பு இல்லை; ஆனால் கண் சோர்வடையும்",
+   "say": "It is a myth. There is no permanent damage. But your eyes work harder and blink less, so they feel tired, dry and achy."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-murugan-newspaper-far.jpg",
    "big": "Did you know?",
-   "en": "After 40, your eyes need much more light to read comfortably.",
+   "en": "After 40, less light reaches the back of the eye.",
    "ta": "40 வயதுக்கு பிறகு படிக்க அதிக வெளிச்சம் தேவை",
-   "say": "Did you know? As we age, less light reaches the back of the eye. After forty, you may need much more light to read comfortably."
+   "say": "Did you know? After forty, less light reaches the back of the eye. So you need more light to read."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-18-daughter-amma-glasses.jpg",
+   "image": "tools/assets/ai/2026-12-13-meena-lamp-beside.jpg",
    "big": "Do this",
-   "en": "Lamp behind or beside you. No glare. Look far every 20 minutes.",
-   "ta": "பக்கவாட்டில் விளக்கு, 20 நிமிடத்துக்கு ஒருமுறை ஓய்வு",
-   "say": "Place a lamp behind or beside you, not in front. Avoid glare on the page. And every twenty minutes, look far away for twenty seconds."
-  },
-  {
-   "big": "Phone at night?",
-   "en": "Don't read a bright phone in a dark room. Turn a light on.",
-   "ta": "இருட்டில் போன் படிக்க வேண்டாம்",
-   "say": "Reading your phone in a dark room? Turn on a room light, and lower the screen brightness."
+   "en": "Lamp beside or behind you, not in front. No glare on the page.",
+   "ta": "விளக்கை முன்னால் அல்ல, பக்கத்தில் அல்லது பின்னால் வையுங்கள்",
+   "say": "Keep the lamp beside or behind you, not in front, with no glare on the page."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-18-appa-newspaper.jpg",
+   "image": "tools/assets/ai/2026-12-13-meena-window-far.jpg",
+   "big": "20-20-20",
+   "en": "Every 20 minutes, look far for 20 seconds.",
+   "ta": "20 நிமிடத்திற்கு ஒருமுறை, 20 வினாடி தூரத்தில் பாருங்கள்",
+   "say": "Every twenty minutes, look far away for twenty seconds."
+  },
+  {
+   "big": "Phone in a dark room?",
+   "en": "Switch on a room light and lower the screen brightness.",
+   "ta": "அறை விளக்கை போட்டு, திரை வெளிச்சத்தை குறையுங்கள்",
+   "say": "Phone in a dark room? Switch on a room light, and lower the screen brightness."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-murugan-new-glasses.jpg",
    "big": "Still struggling?",
-   "en": "Book an eye test today.",
-   "ta": "இன்றே கண் பரிசோதனை செய்யுங்கள்",
-   "say": "If you still struggle to read, even in good light, you may need glasses. Book an eye test today."
+   "en": "Hard to read even in good light? Get an eye test.",
+   "ta": "நல்ல வெளிச்சத்திலும் படிக்க சிரமமா? கண் பரிசோதனை செய்யுங்கள்",
+   "say": "Still struggling to read, even in good light? You may need glasses. Book an eye test."
   }
  ]
 }
