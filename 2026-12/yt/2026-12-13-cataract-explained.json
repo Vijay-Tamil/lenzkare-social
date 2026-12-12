@@ -3,7 +3,8 @@
  "speed": 1.0,
  "scenes": [
   {
-   "image": "tools/assets/ai/2026-11-19-daughter-appa-veranda.jpg",
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-veranda-squint.jpg",
    "big": "Cataract explained",
    "en": "Signs, myths, surgery basics and glasses after surgery.",
    "ta": "கண்புரை – எளிய விளக்கம்",
@@ -34,20 +35,24 @@
    "say": "Most cataracts come with age, often after sixty, though they can start earlier. Diabetes, smoking, years of strong sunlight without protection, and eye injuries can make them come sooner."
   },
   {
-   "image": "tools/assets/ai/2026-11-19-appa-headlight-glare.jpg",
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-night-glare.jpg",
    "big": "Sign 1: glare at night",
    "en": "Headlights look dazzling or starry.",
    "ta": "இரவில் வாகன விளக்கு கண்ணை கூசும்",
    "say": "Now, the signs. Sign one: glare. Headlights at night look dazzling or starry, and driving at night becomes difficult."
   },
   {
-   "image": "tools/assets/ai/2026-11-19-appa-wiping-glasses.jpg",
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-wiping-glasses.jpg",
    "big": "Sign 2: always wiping glasses",
    "en": "Vision looks hazy, as if the glasses are dirty.",
    "ta": "கண்ணாடி அழுக்காக இருப்பது போல் தோன்றும்",
    "say": "Sign two: everything looks hazy, as if your glasses are dirty. You keep wiping them, but the haze does not go away."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-lamp-close.jpg",
    "big": "More signs",
    "en": "Faded colours, needing more light to read, frequent power changes.",
    "ta": "நிறங்கள் மங்கும், படிக்க அதிக வெளிச்சம் தேவை",
@@ -60,6 +65,8 @@
    "say": "Cataract usually changes slowly. So see an eye specialist urgently if your vision drops suddenly, if the eye is painful and red, or if you see flashes of light, or a curtain over your vision."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-specialist.jpg",
    "big": "Myth: wait till it's “ripe”",
    "en": "Fact: no need to wait. Surgery is planned when it affects daily life.",
    "ta": "கண்புரை பழுக்கும் வரை காத்திருக்க வேண்டாம்",
@@ -90,31 +97,40 @@
    "say": "It is usually a short procedure. The eye is numbed, so it is not painful, and most people go home the same day. Usually, one eye is done at a time."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-specialist.jpg",
    "big": "Choose your new lens",
    "en": "Monofocal: clear at one distance. Multifocal: less need for glasses.",
    "ta": "எந்த லென்ஸ் என்று மருத்துவரிடம் கேளுங்கள்",
    "say": "Before surgery, talk to your surgeon about the type of lens. A standard monofocal lens is clear at one distance, usually far, so you will still need reading glasses. Multifocal or extended range lenses can reduce the need for glasses, but they are not right for every eye."
   },
   {
-   "image": "tools/assets/ai/2026-11-19-daughter-appa-phone.jpg",
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-rest-coffee.jpg",
    "big": "After surgery",
    "en": "Use drops as advised. Don't rub. Wear the shield at night.",
    "ta": "கண்ணை தேய்க்காதீர்கள்; சொன்னபடி சொட்டு மருந்து போடுங்கள்",
    "say": "After surgery, use your eye drops exactly as advised, do not rub or press the eye, wear the shield while sleeping, and keep water and soap out of the eye for the first few days. Go for every follow-up visit."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-new-glasses.jpg",
    "big": "Glasses after surgery",
    "en": "Wait till the eye settles, usually a few weeks, then test for new glasses.",
    "ta": "கண் குணமான பிறகு புதிய கண்ணாடி",
    "say": "Now, glasses after surgery. Your power changes after cataract surgery, so your old glasses may not suit you. Wait until your surgeon says the eye has settled, usually a few weeks, and then get a fresh eye test for new glasses."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-walk-sunglasses.jpg",
    "big": "Which glasses?",
    "en": "Reading glasses, or progressives for far, middle and near. Add UV protection.",
    "ta": "படிக்கும் கண்ணாடி அல்லது புரோகிரசிவ் லென்ஸ்",
    "say": "With a standard lens, you may need reading glasses, or progressive lenses for far, middle and near in one pair. Choose lenses with an anti-glare coating and UV protection, and wear sunglasses outdoors."
   },
   {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-13-raghavan-veranda-squint.jpg",
    "big": "Book an eye test",
    "en": "Free at our store. Home eye test in Chennai: ₹100 for the whole family.",
    "ta": "வீட்டிலேயே கண் பரிசோதனை – முழு குடும்பத்துக்கும் ரூ.100",

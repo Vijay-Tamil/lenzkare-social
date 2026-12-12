@@ -100,7 +100,8 @@ def render_full(sc, idx, n, W, H, out):
     """Full-screen photo scene: image covers the frame, dark gradient at the bottom, text on top of it.
     For a "video" scene it writes a transparent overlay PNG (gradient + text + logo) to lay over the clip."""
     y = np.linspace(0, 1, H)[:, None]
-    y0 = 0.36 if W < H else 0.42
+    y0 = 0.36 if W < H else 0.30
+    k = 1.0 if W < H else 1.45  # bigger text on long videos
     a = (np.clip((y - y0) / 0.30, 0, 1) ** 1.2 * 230 + np.clip((0.12 - y) / 0.12, 0, 1) * 110).astype(np.uint8)
     shade = Image.fromarray(np.repeat(a, W, axis=1), "L")
     if sc.get("video"):
@@ -123,16 +124,16 @@ def render_full(sc, idx, n, W, H, out):
     textw = W - 2 * M
     ops = []
     if sc.get("big"):
-        fb = font("Poppins-Bold.ttf", int(H * 0.062))
+        fb = font("Poppins-Bold.ttf", int(H * 0.062 * k))
         for ln in wrap(d, sc["big"], fb, textw):
             ops.append(("y", ln, fb, int(fb.size * 1.15)))
         ops.append(("gap", "", None, int(H * 0.012)))
-    fe = font("Poppins-Bold.ttf", int(H * 0.037))
+    fe = font("Poppins-Bold.ttf", int(H * 0.037 * k))
     for ln in wrap(d, sc.get("en", ""), fe, textw):
         ops.append(("w", ln, fe, int(fe.size * 1.25)))
     if sc.get("ta"):
         ops.append(("gap", "", None, int(H * 0.016)))
-        ft = font("Catamaran.ttf", int(H * 0.028))
+        ft = font("Catamaran.ttf", int(H * 0.028 * k))
         for ln in wrap(d, sc["ta"], ft, textw - 60):
             ops.append(("t", ln, ft, int(ft.size * 1.6)))
     total = sum(o[3] for o in ops)
