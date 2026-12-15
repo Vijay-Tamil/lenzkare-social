@@ -1,54 +1,97 @@
 {
  "voice": "hm_omega",
- "speed": 1.05,
+ "speed": 1.08,
  "scenes": [
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-22-paati-new-glasses.jpg",
+   "image": "tools/assets/ai/2026-11-22-paati-album-squint.jpg",
+   "move": "in",
+   "focus": [
+    0.4,
+    0.35
+   ],
    "big": "Home eye test fee waived?",
-   "en": "Here's how LenzKare member levels work.",
-   "ta": "வீட்டு கண் பரிசோதனை கட்டணம் தள்ளுபடி!",
-   "say": "Want the home eye test fee waived? Here's how LenzKare member levels work."
-  },
-  {
-   "big": "Home eye test",
-   "en": "We test the whole family at home in Chennai. ₹100 for the whole family.",
-   "ta": "முழு குடும்பத்துக்கும் 100 ரூபாய்",
-   "say": "Our home eye test checks the whole family at home in Chennai, for one hundred rupees for the whole family."
-  },
-  {
-   "big": "Member levels",
-   "en": "Your total LenzKare spend unlocks member levels.",
-   "ta": "நீங்கள் செலவிடும் தொகைக்கு ஏற்ப உறுப்பினர் நிலை",
-   "say": "Your total spend at LenzKare unlocks member levels."
+   "en": "Here's how.",
+   "ta": "வீட்டு கண் பரிசோதனை கட்டணம் தள்ளுபடியா?",
+   "say": "Want your home eye test fee waived? Here's how."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-22-paati-album-squint.jpg",
-   "big": "Silver: ₹5,000+",
-   "en": "Spend ₹5,000 or more to reach Silver.",
-   "ta": "5,000 ரூபாய்க்கு மேல் செலவு = சில்வர்",
-   "say": "Spend five thousand rupees or more, and you reach Silver."
+   "image": "tools/assets/ai/2026-11-22-paati-new-glasses.jpg",
+   "move": "out",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "big": "₹100 for the whole family",
+   "en": "Home eye test in Chennai.",
+   "ta": "முழு குடும்பத்துக்கும் 100 ரூபாய்",
+   "say": "In Chennai, our home eye test costs one hundred rupees, for the whole family."
   },
   {
-   "big": "Silver & above",
-   "en": "Home eye test fee waived for Silver members and above.",
-   "ta": "சில்வர் மற்றும் அதற்கு மேல்: வீட்டு பரிசோதனை கட்டணம் இல்லை",
-   "say": "From Silver upwards, the home eye test fee is waived. Perfect for elders who find it hard to travel."
+   "full": true,
+   "image": "tools/assets/ai/2026-12-10-rahul-meena-store.jpg",
+   "move": "left",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "big": "LenzKare member levels",
+   "en": "Your total spend with us builds your level.",
+   "ta": "நீங்கள் வாங்கும் தொகை உங்கள் நிலையை உயர்த்தும்",
+   "say": "But your total spend with us also builds your member level."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-14-raman-new-glasses.jpg",
+   "move": "in",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "big": "₹5,000+ = Silver",
+   "en": "Total spend of ₹5,000 or more.",
+   "ta": "மொத்தம் 5,000 ரூபாய்க்கு மேல் வாங்கினால் சில்வர்",
+   "say": "Reach five thousand rupees in total, and you are a Silver member."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-12-14-anand-appa-veranda.jpg",
+   "move": "right",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "big": "Silver & above: fee waived",
+   "en": "No travel, no traffic for your parents.",
+   "ta": "சில்வர் முதல் வீட்டு பரிசோதனை கட்டணம் இல்லை",
+   "say": "From Silver upwards, the home eye test fee is waived. No travel, and no traffic for your parents."
+  },
+  {
+   "full": true,
+   "image": "tools/assets/ai/2026-11-29-thatha-new-glasses.jpg",
+   "move": "in",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "big": "Did you know?",
+   "en": "After 65, experts advise an eye exam every 1 to 2 years.",
+   "ta": "65 வயதுக்கு மேல் 1-2 ஆண்டுக்கு ஒருமுறை கண் பரிசோதனை",
+   "say": "Did you know? After sixty five, experts advise an eye exam every one to two years."
   },
   {
    "full": true,
    "image": "tools/assets/ai/2026-11-22-divya-paati-booking.jpg",
+   "move": "in",
+   "focus": [
+    0.4,
+    0.25
+   ],
    "big": "Book on WhatsApp",
-   "en": "044 4356 9998. Please give 4+ hours' notice.",
-   "ta": "4 மணி நேரம் முன்பே புக் செய்யுங்கள்",
-   "say": "To book a home eye test, send us a WhatsApp message. Please give at least four hours' notice."
-  },
-  {
-   "big": "Plus: Buy 1 Get 1 FREE",
-   "en": "On spectacles with Fusion lenses. In-store eye test is free.",
-   "ta": "1 வாங்கினால் 1 இலவசம்",
-   "say": "Plus, buy one get one free on spectacles with Fusion lenses. And the eye test in our store is free."
+   "en": "044 4356 9998. At least 4 hours before.",
+   "ta": "குறைந்தது 4 மணி நேரம் முன்பே புக் செய்யுங்கள்",
+   "say": "Book on WhatsApp, at least four hours before. Who at home needs an eye test first?"
   }
  ]
 }

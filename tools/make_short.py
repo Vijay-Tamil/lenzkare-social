@@ -24,6 +24,8 @@ Spec:
                                                  #   clip) fills the screen instead of a photo; same text overlay
                                                  #   as "full"; looped/trimmed to the voiceover length; its own
                                                  #   sound is dropped. "video_start": seconds to skip at the start.
+     "move": "in"                                # optional, with "full" photos: the photo moves (in / out / left / right)
+                                                 #   while the text stays still. "focus": [x, y] (0-1) is the point to move to.
     }
   ],
   "cta": true                      # append the standard LenzKare closing card (default true)
@@ -260,6 +262,19 @@ def music(seconds, out):
     fade = np.minimum(1, np.minimum(t / 1.5, (seconds - t) / 1.5))
     sf.write(out, (y * fade * 0.25).astype(np.float32), SR)
 
+def photo_move(sc, frames, W, H, out):
+    """Turn a photo into a moving clip (push in, pull out or pan) for a "move" scene."""
+    n = max(frames - 1, 1)
+    e = f"(0.5-0.5*cos(PI*on/{n}))"  # ease in and out
+    fx, fy = sc.get("focus", [0.5, 0.35])
+    mv = sc["move"]
+    z = {"in": f"1+0.16*{e}", "out": f"1.16-0.16*{e}"}.get(mv, "1.14")
+    x = {"left": f"(iw-iw/zoom)*(1-{e})", "right": f"(iw-iw/zoom)*{e}"}.get(mv, f"(iw-iw/zoom)*{fx}")
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", sc["image"], "-vf",
+                    f"scale={W*3}:{H*3}:force_original_aspect_ratio=increase:flags=lanczos,crop={W*3}:{H*3}:(iw-ow)/2:(ih-oh)*{sc.get('crop_y', 0.0)},"
+                    f"zoompan=z='{z}':x='{x}':y='(ih-ih/zoom)*{fy}':d={frames}:s={W}x{H}:fps=30,format=yuv420p",
+                    "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out], check=True)
+
 def main():
     spec_path, out = sys.argv[1], sys.argv[2]
     land = "--landscape" in sys.argv
@@ -271,9 +286,14 @@ def main():
     n = len(scenes)
     clips = []
     for i, sc in enumerate(scenes):
+        moving = sc.get("move") and sc.get("full") and sc.get("image") and not sc.get("video")
+        if moving:
+            sc["video"] = f"{tmp}/m{i}.mp4"
         png, wav = f"{tmp}/s{i}.png", f"{tmp}/s{i}.wav"
         render_scene(sc, i, n, W, H, png)
         dur = tts(sc["say"], voice, speed, wav) + 0.35 if sc.get("say") else sc.get("seconds", 2.5)
+        if moving:
+            photo_move(sc, int(dur * 30), W, H, sc["video"])
         clips.append((png, wav if sc.get("say") else None, dur, sc.get("video"), sc.get("video_start", 0)))
     if spec.get("cta", True):
         png, wav = f"{tmp}/cta.png", f"{tmp}/cta.wav"
