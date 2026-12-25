@@ -1,60 +1,40 @@
 {
- "voice": "hm_omega",
+ "voice": "hf_beta",
  "speed": 1.05,
  "scenes": [
-  {
-   "full": true,
-   "image": "tools/assets/ai/2026-11-23-priya-office-smile.jpg",
-   "big": "Thinking of contact lenses?",
-   "en": "Do this first.",
-   "ta": "காண்டாக்ட் லென்ஸ் போட ஆசையா?",
-   "say": "Thinking of switching to contact lenses? Do this first."
-  },
-  {
+  {"full": true, "move": "in", "image": "tools/assets/ai/2026-11-23-priya-sleepy-bed.jpg",
+   "big": "Slept in your lenses again?",
+   "en": "It's a big infection risk.",
+   "ta": "லென்ஸுடன் தூங்கினீர்களா?",
+   "say": "Slept in your contact lenses again? That's a big infection risk. Here's how to wear lenses safely."},
+  {"full": true, "move": "right", "image": "tools/assets/ai/2026-12-09-karthik-eye-test.jpg",
    "big": "Eye test first",
-   "en": "Your contact lens power can differ from your glasses power.",
-   "ta": "கண்ணாடி பவரும் லென்ஸ் பவரும் ஒன்றல்ல",
-   "say": "Get an eye test first. Your contact lens power can be different from your glasses power, because the lens sits right on the eye."
-  },
-  {
-   "big": "Brands we stock",
-   "en": "Acuvue · Bausch+Lomb · Alcon · CooperVision · Freshlook",
-   "ta": "முன்னணி பிராண்டுகள் எல்லாம் கிடைக்கும்",
-   "say": "We stock Acuvue, Bausch and Lomb, Alcon, CooperVision, and Freshlook."
-  },
-  {
-   "full": true,
-   "image": "tools/assets/ai/2026-11-23-priya-lens-case.jpg",
-   "big": "Daily, monthly, coloured",
-   "en": "We help you pick what suits your eyes and routine.",
-   "ta": "தினசரி, மாதாந்திர, கலர் லென்ஸ்கள்",
-   "say": "Daily, monthly, or coloured lenses. We help you pick what suits your eyes and your routine."
-  },
-  {
-   "full": true,
-   "image": "tools/assets/ai/2026-11-23-priya-handwash.jpg",
-   "big": "Golden rules",
-   "en": "Wash hands. Fresh solution. Never sleep or swim in lenses.",
-   "ta": "கை கழுவுங்கள், லென்ஸுடன் தூங்காதீர்கள்",
-   "say": "Golden rules. Wash and dry your hands, use fresh solution every time, and never sleep or swim in your lenses."
-  },
-  {
+   "en": "Contact lens power can differ from glasses power.",
+   "ta": "கண்ணாடி பவரும் லென்ஸ் பவரும் வேறாக இருக்கலாம்",
+   "say": "First, get an eye test. Your contact lens power can be different from your glasses power, because the lens sits right on the eye."},
+  {"full": true, "move": "in", "image": "tools/assets/ai/2026-11-23-priya-handwash.jpg",
+   "big": "Clean hands, every time",
+   "en": "Wash and dry your hands before touching lenses.",
+   "ta": "லென்ஸைத் தொடும் முன் கை கழுவுங்கள்",
+   "say": "Wash and dry your hands every time, before you touch your lenses."},
+  {"full": true, "move": "left", "image": "tools/assets/ai/2026-11-23-priya-lens-case.jpg",
    "big": "Did you know?",
    "en": "Tap water can carry germs that cause serious eye infections.",
    "ta": "குழாய் நீர் லென்ஸில் படக்கூடாது",
-   "say": "Did you know? Tap water can carry germs that cause serious eye infections. So never rinse your lenses with water."
-  },
-  {
-   "big": "Urgent if...",
-   "en": "Red, painful or blurry eye: remove the lens, see an eye specialist.",
-   "ta": "கண் சிவந்து வலித்தால் லென்ஸைக் கழற்றி உடனே கண் மருத்துவரிடம்",
-   "say": "If your eye turns red, painful, or blurry, remove the lens and see an eye specialist urgently."
-  },
-  {
+   "say": "Did you know? Tap water can carry germs that cause serious eye infections. Use fresh solution every time, never water."},
+  {"big": "Urgent if...",
+   "en": "Red, painful or blurry eye: remove the lens and see an eye specialist.",
+   "ta": "கண் சிவந்து வலித்தால் லென்ஸைக் கழற்றி உடனே கண் மருத்துவரைப் பாருங்கள்",
+   "say": "If your eye turns red, painful, or blurry, remove the lens and see an eye specialist urgently."},
+  {"full": true, "move": "out", "image": "tools/assets/ai/2026-12-10-rahul-meena-store.jpg",
+   "big": "Brands we stock",
+   "en": "Acuvue · Bausch+Lomb · Alcon · CooperVision · Freshlook",
+   "ta": "முன்னணி பிராண்டுகள் எல்லாம் கிடைக்கும்",
+   "say": "We stock Acuvue, Bausch and Lome, Alcon, Cooper Vision and Fresh Look, in daily, monthly and coloured lenses."},
+  {"full": true, "move": "in", "image": "tools/assets/ai/2026-11-23-priya-office-smile.jpg",
    "big": "Free eye test in store",
-   "en": "Get contact lens advice at our store.",
+   "en": "Contact lens advice at LenzKare, Arumbakkam.",
    "ta": "கடையில் இலவச கண் பரிசோதனை",
-   "say": "Visit our store for a free eye test and contact lens advice."
-  }
+   "say": "Visit our store for a free eye test and contact lens advice."}
  ]
 }
