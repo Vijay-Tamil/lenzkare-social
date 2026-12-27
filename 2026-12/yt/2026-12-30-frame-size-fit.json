@@ -4,53 +4,66 @@
  "scenes": [
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-18-woman-trying-frames.jpg",
-   "big": "Does your frame fit?",
-   "en": "3 quick checks",
-   "ta": "உங்கள் கண்ணாடி சரியாக பொருந்துகிறதா?",
-   "say": "Does your frame really fit you? Three quick checks."
+   "move": "in",
+   "focus": [0.7, 0.25],
+   "image": "tools/assets/ai/2026-11-26-arjun-mirror.jpg",
+   "big": "Glasses keep sliding down?",
+   "en": "Your frame may not fit",
+   "ta": "கண்ணாடி மூக்கில் வழுக்குகிறதா?",
+   "say": "Glasses keep sliding down your nose? Your frame may not fit."
   },
   {
+   "full": true,
+   "move": "left",
+   "image": "tools/assets/ai/2026-11-18-woman-trying-frames.jpg",
    "big": "Why fit matters",
    "en": "The centre of each lens must sit in front of your pupil.",
    "ta": "லென்ஸின் மையம் கண்மணிக்கு நேராக இருக்க வேண்டும்",
-   "say": "Why does fit matter? The centre of each lens must sit right in front of your pupil. A loose or crooked frame shifts it, and your eyes work harder."
+   "say": "Here is why. The centre of each lens must sit right in front of your pupil, or your eyes work harder."
+  },
+  {
+   "big": "Did you know?",
+   "en": "A crooked frame can make even the right power feel wrong.",
+   "ta": "சாய்ந்த ஃப்ரேம் சரியான பவரையும் தவறாக உணர வைக்கும்",
+   "say": "Did you know? A crooked frame can make even the right power feel wrong."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-20-karthik-amma-mirror.jpg",
+   "move": "in",
+   "focus": [0.45, 0.3],
+   "image": "tools/assets/ai/2026-11-25-senthil-trying-frames.jpg",
    "big": "1. Width",
-   "en": "Frame as wide as your face. No pressing on temples, no gaps.",
+   "en": "As wide as your face. No pressing, no gaps.",
    "ta": "முகத்தின் அகலத்திற்கு ஏற்ற ஃப்ரேம்",
-   "say": "Check one. Width. The frame should be about as wide as your face, without pressing on your temples or leaving big gaps."
-  },
-  {
-   "big": "2. Bridge",
-   "en": "Rests on your nose. No sliding down, no red marks.",
-   "ta": "மூக்கில் வழுக்கக்கூடாது, தழும்பு வரக்கூடாது",
-   "say": "Check two. The bridge. It should rest gently on your nose. If it keeps sliding down or leaves red marks, it does not fit."
+   "say": "Check one, width. About as wide as your face, with no pressing and no gaps."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-11-18-father-son-store.jpg",
+   "move": "right",
+   "image": "tools/assets/ai/2026-12-12-nandhini-new-glasses.jpg",
+   "big": "2. Bridge",
+   "en": "Rests on your nose. No sliding, no red marks.",
+   "ta": "மூக்கில் வழுக்கக்கூடாது, தழும்பு வரக்கூடாது",
+   "say": "Check two, the bridge. It should rest gently on your nose, with no sliding and no red marks."
+  },
+  {
+   "full": true,
+   "move": "in",
+   "focus": [0.55, 0.3],
+   "image": "tools/assets/ai/2026-12-13-arjun-new-glasses.jpg",
    "big": "3. Temples",
    "en": "Arms curve softly behind the ears. No pain.",
    "ta": "காதின் பின்னால் மென்மையாக பொருந்த வேண்டும்",
-   "say": "Check three. The arms. They should curve softly behind your ears, with no pain after a few hours."
-  },
-  {
-   "big": "Buy 1 Get 1 FREE",
-   "en": "On spectacles with LenzKare Fusion lenses. Frames from ₹899.",
-   "ta": "ஒன்று வாங்கினால் ஒன்று இலவசம்",
-   "say": "Get it fitted right. Buy one, get one free on spectacles with LenzKare Fusion lenses. Frames start from eight hundred and ninety-nine rupees, with a six-month frame warranty."
+   "say": "Check three, the arms. They should curve softly behind your ears, with no pain after a few hours."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-12-14-anand-own-glasses.jpg",
-   "big": "Come try them on",
+   "move": "out",
+   "image": "tools/assets/ai/2026-12-10-rahul-meena-store.jpg",
+   "big": "Buy 1 Get 1 FREE",
    "en": "Free eye test in store. We adjust your frame for you.",
    "ta": "கடையில் கண் பரிசோதனை இலவசம்",
-   "say": "Come to our store for a free eye test, and we will adjust your frame for you."
+   "say": "Come to our store for a free eye test, and we will adjust your frame. Buy one, get one free on spectacles with LenzKare Fusion lenses."
   }
  ]
 }
