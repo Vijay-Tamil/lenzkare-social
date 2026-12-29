@@ -1,54 +1,85 @@
 {
- "voice": "hf_alpha",
- "speed": 1.05,
+ "voice": "hm_psi",
+ "speed": 1.1,
  "scenes": [
   {
-   "full": true,
-   "image": "tools/assets/ai/2026-11-22-ravi-morning-walk.jpg",
+   "video": "tools/assets/ai/2027-01-01-ganesan-lakshmi-walk-vertical.mp4",
    "big": "New Year goal: walk!",
    "en": "Your eyes will thank you.",
    "ta": "புத்தாண்டு இலக்கு: தினமும் நடை!",
-   "say": "Happy New Year! Here is one resolution your eyes will love. Move more."
-  },
-  {
-   "big": "3. Better blood flow",
-   "en": "The retina and optic nerve need steady blood supply.",
-   "ta": "கண் நரம்புக்கு நல்ல ரத்த ஓட்டம்",
-   "say": "Number three. Better blood flow. The retina and the optic nerve need a steady supply of blood and oxygen, and regular exercise supports healthy circulation."
+   "say": "Happy New Year! One goal your eyes will love: walk daily."
   },
   {
    "full": true,
-   "image": "tools/assets/ai/2026-12-04-kavya-morning-walk.jpg",
-   "big": "2. Sugar & BP",
-   "en": "Exercise helps control diabetes and BP, which protect the eyes.",
-   "ta": "சர்க்கரை, ரத்த அழுத்தம் கட்டுப்படும்",
-   "say": "Number two. Exercise helps keep blood sugar and blood pressure in control. Both, when high, can damage the tiny blood vessels in your eyes."
+   "move": "in",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "image": "tools/assets/ai/2026-11-22-ravi-morning-walk.jpg",
+   "big": "Why it helps",
+   "en": "Your retina and optic nerve need steady blood flow.",
+   "ta": "கண் நரம்புக்கு சீரான ரத்த ஓட்டம் தேவை",
+   "say": "Why? Your retina and optic nerve need steady blood flow, and walking helps circulation."
   },
   {
    "full": true,
+   "move": "left",
+   "image": "tools/assets/ai/2026-12-15-raghavan-meena-walk.jpg",
+   "big": "Sugar & BP",
+   "en": "Walking helps control sugar and BP. That protects your eyes.",
+   "ta": "சர்க்கரை, ரத்த அழுத்தம் கட்டுப்பட்டால் கண்கள் பாதுகாப்பாக இருக்கும்",
+   "say": "Walking also helps control sugar and blood pressure. High levels can damage tiny blood vessels in the eyes."
+  },
+  {
+   "full": true,
+   "move": "out",
    "image": "tools/assets/ai/2026-11-21-girl-cycle-park.jpg",
-   "big": "1. Daylight for kids",
-   "en": "Outdoor play in daylight helps lower the risk of short sight.",
-   "ta": "குழந்தைகள் வெளியே விளையாடட்டும்",
-   "say": "Number one. For children, playing outdoors in daylight is linked to a lower risk of short sight. So walk together as a family."
-  },
-  {
    "big": "Did you know?",
-   "en": "Studies suggest active people have a lower risk of some eye diseases.",
-   "ta": "சுறுசுறுப்பானவர்களுக்கு கண் நோய் ஆபத்து குறைவு",
-   "say": "Did you know? Studies suggest people who stay active have a lower risk of some eye diseases, like glaucoma."
+   "en": "Studies show outdoor play in daylight lowers kids' risk of short sight.",
+   "ta": "வெளியே விளையாடும் குழந்தைகளுக்கு கிட்டப்பார்வை ஆபத்து குறைவு",
+   "say": "Did you know? Studies show kids who play outdoors in daylight have a lower risk of short sight."
   },
   {
-   "big": "Start small",
-   "en": "30 minutes a day. Sunglasses in strong sun. Never look at the sun.",
-   "ta": "தினமும் 30 நிமிடம், வெயிலில் கூலிங் கிளாஸ்",
-   "say": "Start small. Thirty minutes of brisk walking a day. Wear sunglasses in strong sun, and never look straight at the sun."
+   "full": true,
+   "move": "right",
+   "image": "tools/assets/ai/2026-12-04-kavya-morning-walk.jpg",
+   "big": "Step 1: 30 minutes",
+   "en": "A brisk walk, 30 minutes a day, with your family.",
+   "ta": "தினமும் 30 நிமிடம் வேகமாக நடங்கள், குடும்பத்துடன்",
+   "say": "Step one. Walk briskly, thirty minutes a day, with your family."
   },
   {
+   "full": true,
+   "move": "in",
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "image": "tools/assets/ai/2026-12-13-raghavan-walk-sunglasses.jpg",
+   "big": "Step 2: Sunglasses",
+   "en": "Wear sunglasses in strong sun. Never look straight at the sun.",
+   "ta": "வெயிலில் கூலிங் கிளாஸ் அணியுங்கள். சூரியனை நேராக பார்க்காதீர்கள்.",
+   "say": "Step two. Sunglasses in strong sun. Never look straight at the sun."
+  },
+  {
+   "big": "Urgent if...",
+   "en": "Sudden blur, flashes or eye pain? See an eye specialist quickly.",
+   "ta": "திடீர் மங்கல், ஒளி மின்னல் அல்லது கண் வலி? உடனே கண் மருத்துவரை அணுகுங்கள்",
+   "say": "Warning signs: a sudden blur, flashes, or eye pain. See an eye specialist quickly."
+  },
+  {
+   "full": true,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "image": "tools/assets/ai/2026-12-29-ganesh-family-balcony.jpg",
    "big": "Healthy eyes in 2027",
    "en": "Start the year with a family eye test.",
-   "ta": "2027-ஐ கண் பரிசோதனையுடன் தொடங்குங்கள்",
-   "say": "Start the new year right. Book an eye test for your family."
+   "ta": "2027-ஐ குடும்ப கண் பரிசோதனையுடன் தொடங்குங்கள்",
+   "say": "Start the new year with a family eye test."
   }
  ]
 }
